@@ -1,8 +1,7 @@
 (rr-rdm-pid)=
 # Persistent Identifiers
 
-Persistent identifiers (PIDs) are long-lasting references to digital resources that remain valid even if the resource's location changes.
-They are fundamental to making research findable, accessible, and citable in the long term.
+Persistent identifiers (PIDs) are long-lasting references to digital resources that remain valid even if the resource's location changes. They are fundamental to making research findable, accessible, and citable in the long term.
 Throughout this book, you'll see recommendations to "assign a DOI" or use persistent identifiers - this chapter explains what PIDs are, how they work, and how they enable FAIR and open research practices.
 
 <!-- TODO: Add illustration for persistent identifiers when available -->
