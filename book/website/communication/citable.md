@@ -18,6 +18,7 @@ In this chapter, we will describe how working reproducibly will allow you to get
 test
 
 ```{figure} ../figures/orcid-ids.*
+```{figure} ../../figures/orcid-ids.*
 ---
 name: orcid-ids
 alt: This image shows a female researcher in the centre with her arms raised. She is surrounded in an orbit by different types of documents. On the top left, there is a caption stating 'ORCID IDS', while on the bottom right there is the text that says - 'One ring to rule all outputs'.
